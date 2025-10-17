@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Q1 Drill 2</title>
+
+	<!-- Google Fonts -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+
+	<style>
+		
+		body{
+			font-family:"Montserrat";
+			background-image: url(https://wallpapers.com/images/hd/spotify-background-6dqfrop4arcronbn.jpg);
+			background-size: cover;
+		}
+
+		form{
+			position: center;
+			width: 55%;
+			padding: 30px;
+			margin: 5% auto;
+			border-radius: 15px;
+			border: 10px solid #00db4d;
+			background: #1a1414;
+		}
+
+		header{
+			color:#00db4d;
+			text-align: center;
+		}
+
+		h3{
+			color: #00db4d;
+			margin-bottom: 0;
+		}
+
+		input[type="text"]{
+			width:800px;
+			height: 25px;
+			border-radius: 6px;
+			padding: 6px;
+		}
+
+		textarea{
+			width: 800px;
+			height: 90px;
+			border-radius: 6px;
+			padding: 6px;
+		}
+
+		label{
+			color:#00db4d;
+		}
+
+		select{
+			width: 300px;
+			height: 30px;
+		}
+
+		input[type="submit"]{
+			font-family:"Montserrat";
+			background-color:#00db4d;
+			border-radius: 15px;
+			width: 100;
+			height: 50px;
+			margin-top: 45px;
+			margin-left: 38%;
+			margin-right: 43%;
+		}
+
+	</style>
+
+</head>
+
+<body>
+<form>
+	
+	<header> 
+		<h1>Music Recommendation</h1>
+	</header>
+
+
+<!-- INFO -->
+	
+	<h3><label for="name">Your Name:</label></h3>
+	<input type="text" id="name1" name="name"><br>
+
+	<h3><label for="email">Your Email:</label></h3>
+	<input type="text" id="email1" name="email"><br>
+
+	<h3><label for="title">Title of Song Recommendation:</label></h3>
+	<input type="text" id="title1" name="title"><br>
+
+	<h3><label for="artist">Artist of Song Recommendation:</label></h3>
+	<input type="text" id="artist1" name="artist"><br>
+
+	<h3><label for="why">Why do you recommend it?</label></h3>
+	<textarea name="message" placeholder="Feedback here..."></textarea>
+	<br>
+
+
+<!-- GENRES -->
+
+	<h3><label for="genre">Genres (select all that apply):</label></h3>
+
+		<input type="checkbox" id="pop1" name="genre" value="pop">
+		<label for="pop">Pop</label>
+
+		<input type="checkbox" id="rnb1" name="genre" value="rnb">
+		<label for="rnb">RnB</label>
+
+		<input type="checkbox" id="rock1" name="genre" value="rock">
+		<label for="rock">Rock</label>
+
+		<input type="checkbox" id="jazz1" name="genre" value="jazz">
+		<label for="jazz">Jazz</label>
+
+		<input type="checkbox" id="classical1" name="genre" value="classical">
+		<label for="classical">Classical</label>
+		<br>
+
+
+<!-- RATE -->
+	
+	<h3><label for="rate">Rate the Song (5 = best):</label></h3>
+
+		<input type="radio" id="one" name="crust" value="1">
+		<label for="1">1/5</label>
+
+		<input type="radio" id="two" name="crust" value="2">
+		<label for="2">2/5</label>
+
+		<input type="radio" id="three" name="crust" value="3">
+		<label for="3">3/5</label>
+
+		<input type="radio" id="four" name="crust" value="4">
+		<label for="4">4/5</label>
+
+		<input type="radio" id="five" name="crust" value="5">
+		<label for="5">5/5</label>
+		<br>
+
+
+<!-- PLATFORM -->
+
+	<h3><label for="platform">Where did you hear it?</label></h3>
+
+		<select id="platform" name="platform">
+			<option value="select">-- Select Platform --</option>
+			<option value="spotify">Spotify</option>
+			<option value="apple">Apple Music</option>
+			<option value="youtube">Youtube</option>
+		</select>
+		<br>
+
+
+<!-- SUBMIT -->
+
+	<input type="submit" value="Submit Recommendation">
+
+</form>
+</body>
+</html>
